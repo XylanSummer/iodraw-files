@@ -51,14 +51,26 @@
         <mxCell id="4dN72A35e-d_RiINBZcp-24" value="&lt;h5&gt;&lt;font face=&quot;Times New Roman&quot;&gt;机械信号与细胞命运分析&lt;/font&gt;&lt;/h5&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="210" y="144" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="4dN72A35e-d_RiINBZcp-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="4dN72A35e-d_RiINBZcp-25" target="4dN72A35e-d_RiINBZcp-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="4dN72A35e-d_RiINBZcp-25" value="&lt;h5&gt;&lt;font face=&quot;Times New Roman&quot;&gt;染色质状态与表观遗传分析&lt;/font&gt;&lt;/h5&gt;" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;rounded=1;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="370" y="144" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4dN72A35e-d_RiINBZcp-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="4dN72A35e-d_RiINBZcp-26" target="4dN72A35e-d_RiINBZcp-34">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="4dN72A35e-d_RiINBZcp-26" value="&lt;h5&gt;&lt;font face=&quot;Times New Roman&quot;&gt;三维染色质构象分析&lt;/font&gt;&lt;/h5&gt;" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;rounded=1;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="520" y="144" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="4dN72A35e-d_RiINBZcp-30" value="" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="210" y="284" width="120" height="60" as="geometry" />
+        <mxCell id="4dN72A35e-d_RiINBZcp-30" value="&lt;div&gt;YAP/TAZ&lt;/div&gt;&lt;div&gt;表达&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="210" y="243" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4dN72A35e-d_RiINBZcp-32" value="" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;rounded=1;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="370" y="243" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4dN72A35e-d_RiINBZcp-34" value="" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;rounded=1;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="520" y="243" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
