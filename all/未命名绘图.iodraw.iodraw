@@ -37,22 +37,24 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="4dN72A35e-d_RiINBZcp-21" value="生物机械力调控肝癌细胞命运的变化规律" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="285" y="70" width="290" height="40" as="geometry" />
+          <mxGeometry x="285" y="70" width="290" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="4dN72A35e-d_RiINBZcp-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" target="4dN72A35e-d_RiINBZcp-30">
+        <mxCell id="4dN72A35e-d_RiINBZcp-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="270" y="204" as="sourcePoint" />
+            <mxPoint x="430" y="217" as="sourcePoint" />
+            <mxPoint x="270" y="270" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="4dN72A35e-d_RiINBZcp-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="4dN72A35e-d_RiINBZcp-25" target="4dN72A35e-d_RiINBZcp-32">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="4dN72A35e-d_RiINBZcp-25" value="依赖生物机械力的染色质动态重塑分析" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;rounded=1;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="370" y="144" width="120" height="60" as="geometry" />
+          <mxGeometry x="280" y="144" width="300" height="46" as="geometry" />
         </mxCell>
-        <mxCell id="4dN72A35e-d_RiINBZcp-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" target="4dN72A35e-d_RiINBZcp-34">
+        <mxCell id="4dN72A35e-d_RiINBZcp-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="580" y="204" as="sourcePoint" />
+            <mxPoint x="430" y="191" as="sourcePoint" />
+            <mxPoint x="580" y="244" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="4dN72A35e-d_RiINBZcp-30" value="&lt;div&gt;YAP/TAZ&lt;/div&gt;&lt;div&gt;表达&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
