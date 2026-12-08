@@ -113,14 +113,14 @@
         <mxCell id="4dN72A35e-d_RiINBZcp-51" value="&lt;h3&gt;&lt;font face=&quot;Times New Roman&quot;&gt;揭示生物机械力-染色质重塑-肿瘤细胞命运可塑性的调控机制&lt;/font&gt;&lt;/h3&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
           <mxGeometry x="210" y="-253" width="440" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="jqpUdgdfjEjqMqAyz_g--4" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="230" y="-1110" width="120" height="60" as="geometry" />
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--4" value="&lt;div&gt;1. 2D/3D细胞培养&lt;/div&gt;&lt;div&gt;2. BL-Hi-C、ChIP-seq、CUT&amp;amp;Tag、RNAseq&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="80" y="-1110" width="270" height="60" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--5" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="490" y="-1110" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--6" value="前期研究基础（已完成）" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="370" y="-1150" width="150" height="30" as="geometry" />
+          <mxGeometry x="339" y="-1150" width="150" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
