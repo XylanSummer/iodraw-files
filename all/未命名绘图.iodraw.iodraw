@@ -81,8 +81,8 @@
         <mxCell id="4dN72A35e-d_RiINBZcp-37" value="多组学整合及关键染色质调控元件筛选" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="370" y="343" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="4dN72A35e-d_RiINBZcp-41" value="明确染色质重塑" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="370" y="483" width="120" height="60" as="geometry" />
+        <mxCell id="4dN72A35e-d_RiINBZcp-41" value="YAP介导染色质重塑的分子机制及因果验证" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="230" y="420" width="390" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
