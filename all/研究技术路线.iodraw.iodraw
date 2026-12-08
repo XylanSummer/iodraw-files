@@ -140,7 +140,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="jqpUdgdfjEjqMqAyz_g--47" value="&lt;br&gt;&lt;ul&gt;&lt;li&gt;肝细胞分化与c&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--47" value="&lt;br&gt;&lt;ul&gt;&lt;li&gt;肝细胞分化与成熟程度&lt;/li&gt;&lt;li&gt;检测ALB分泌与CYP活性&lt;/li&gt;&lt;li&gt;药物代谢功能&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="112" y="-349" width="195" height="60" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="jqpUdgdfjEjqMqAyz_g--49" target="jqpUdgdfjEjqMqAyz_g--53">
@@ -157,7 +157,7 @@
         <mxCell id="jqpUdgdfjEjqMqAyz_g--50" value="肝细胞分化与功能成熟评价" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="127" y="-377" width="165" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="jqpUdgdfjEjqMqAyz_g--51" value="关键调控元件功能验证" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--51" value="&lt;div&gt;2D/3D模型验证与材料设计&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="420" y="-377" width="165" height="30" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--52" value="04 调控网络的生物学功能与生物材料应用" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
