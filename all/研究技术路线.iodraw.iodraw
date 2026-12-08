@@ -129,6 +129,9 @@
         <mxCell id="jqpUdgdfjEjqMqAyz_g--44" value="验证YAP相关的染色质环重塑是否介导细胞命运转换" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="140" y="-452" width="490" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="jqpUdgdfjEjqMqAyz_g--45" target="jqpUdgdfjEjqMqAyz_g--56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--45" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;gradientColor=none;strokeWidth=2;dashed=1;flipV=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="60" y="-400" width="650" height="150" as="geometry" />
         </mxCell>
@@ -169,8 +172,8 @@
         <mxCell id="jqpUdgdfjEjqMqAyz_g--55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.476;entryY=-0.061;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="jqpUdgdfjEjqMqAyz_g--44" target="jqpUdgdfjEjqMqAyz_g--52">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="jqpUdgdfjEjqMqAyz_g--56" value="&lt;p&gt;&lt;font style=&quot;font-size: 16px;&quot; face=&quot;Times New Roman&quot;&gt;&lt;b&gt;回答核心科学问题&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;div&gt;阐明生物机械力通过影响YAP的核质转位重塑调控肝祖细胞的染色质相互作用的分子机制，&lt;/div&gt;&lt;div&gt;并为机制导向的生物材料设计提供理论依据&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="86" y="-230" width="624" height="60" as="geometry" />
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--56" value="&lt;p&gt;&lt;font style=&quot;font-size: 16px;&quot; face=&quot;Times New Roman&quot;&gt;&lt;b&gt;回答核心科学问题及验证科学假设&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;div style=&quot;font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;阐明生物机械力通过影响YAP的核质转位重塑调控肝祖细胞的染色质相互作用的分子机制，&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;并为机制导向的生物材料设计提供理论依据&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="73" y="-233" width="624" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
