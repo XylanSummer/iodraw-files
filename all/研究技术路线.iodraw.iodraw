@@ -64,7 +64,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--22" value="&lt;ul&gt;&lt;li&gt;免疫荧光检测YAP随时间的动态变化&lt;/li&gt;&lt;li&gt;YAP在细胞核与细胞质的荧光信号比值&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="70" y="-699" width="260" height="49" as="geometry" />
+          <mxGeometry x="98" y="-699" width="260" height="49" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="jqpUdgdfjEjqMqAyz_g--23" target="jqpUdgdfjEjqMqAyz_g--27">
           <mxGeometry relative="1" as="geometry">
@@ -78,7 +78,7 @@
           <mxGeometry x="420" y="-699" width="260" height="49" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--24" value="YAP在不同培养材料中随时间的动态变化" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="80" y="-727" width="240" height="30" as="geometry" />
+          <mxGeometry x="108" y="-727" width="240" height="30" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--25" value="YAP定位的因果机制" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="455" y="-727" width="190" height="30" as="geometry" />
@@ -104,7 +104,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--38" value="&lt;br&gt;&lt;ul&gt;&lt;li&gt;激活型/抑制型染色质环&lt;/li&gt;&lt;li&gt;三维染色质结构特征&lt;/li&gt;&lt;li&gt;YAP/CEBPB共调控机制&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="115" y="-523" width="195" height="60" as="geometry" />
+          <mxGeometry x="130.5" y="-523" width="195" height="60" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="jqpUdgdfjEjqMqAyz_g--40" target="jqpUdgdfjEjqMqAyz_g--44">
           <mxGeometry relative="1" as="geometry">
@@ -115,13 +115,13 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--40" value="&lt;ul&gt;&lt;li&gt;干预YAP的蛋白活性&lt;/li&gt;&lt;li&gt;降低或过表达YAP的基因&lt;/li&gt;&lt;li&gt;共调控转录因子功能干预&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="405.5" y="-523" width="200" height="60" as="geometry" />
+          <mxGeometry x="450" y="-523" width="200" height="60" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--41" value="染色质环与共调控因子解析" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="130" y="-551" width="165" height="30" as="geometry" />
+          <mxGeometry x="145.5" y="-551" width="165" height="30" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--42" value="关键调控元件功能验证" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="423" y="-551" width="165" height="30" as="geometry" />
+          <mxGeometry x="467.5" y="-551" width="165" height="30" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--43" value="03 染色质重塑与命运转换的分子机制" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="255" y="-584" width="260" height="30" as="geometry" />
@@ -141,7 +141,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--47" value="&lt;br&gt;&lt;ul&gt;&lt;li&gt;肝细胞分化与成熟程度&lt;/li&gt;&lt;li&gt;检测ALB分泌与CYP活性&lt;/li&gt;&lt;li&gt;药物代谢功能&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="112" y="-349" width="195" height="60" as="geometry" />
+          <mxGeometry x="130.5" y="-349" width="195" height="60" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="jqpUdgdfjEjqMqAyz_g--49" target="jqpUdgdfjEjqMqAyz_g--53">
           <mxGeometry relative="1" as="geometry">
@@ -152,13 +152,13 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--49" value="&lt;ul&gt;&lt;li&gt;跨模型机制验证&lt;/li&gt;&lt;li&gt;机制导向的支架参数设计&lt;/li&gt;&lt;li&gt;细胞命运调控评价&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="402.5" y="-349" width="200" height="60" as="geometry" />
+          <mxGeometry x="450" y="-349" width="200" height="60" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--50" value="肝细胞分化与功能成熟评价" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="127" y="-377" width="165" height="30" as="geometry" />
+          <mxGeometry x="145.5" y="-377" width="165" height="30" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--51" value="&lt;div&gt;2D/3D模型验证与材料设计&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="420" y="-377" width="165" height="30" as="geometry" />
+          <mxGeometry x="467.5" y="-377" width="165" height="30" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--52" value="04 调控网络的生物学功能与生物材料应用" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="255" y="-410" width="260" height="30" as="geometry" />
@@ -168,6 +168,9 @@
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.476;entryY=-0.061;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="jqpUdgdfjEjqMqAyz_g--44" target="jqpUdgdfjEjqMqAyz_g--52">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--56" value="&lt;div&gt;回答核心科学问题&lt;/div&gt;&lt;div&gt;阐明生物机械力通过影响YAP的核质转位重塑调控肝祖细胞的染色质相互作用的分子机制&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="181" y="-240" width="429" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
