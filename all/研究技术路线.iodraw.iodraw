@@ -13,8 +13,8 @@
         <mxCell id="4dN72A35e-d_RiINBZcp-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="4dN72A35e-d_RiINBZcp-9" target="4dN72A35e-d_RiINBZcp-18" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="4dN72A35e-d_RiINBZcp-9" value="&lt;div&gt;科学假设&lt;/div&gt;&lt;div&gt;生物&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fillColor=#fff2cc;strokeColor=#d6b656;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
-          <mxGeometry x="110" y="-1000" width="540" height="40" as="geometry" />
+        <mxCell id="4dN72A35e-d_RiINBZcp-9" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;科学假设&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;生物机械力通过调控YAP的核质转位，重塑染色质三维结构，进而调控肝组细胞命运&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fillColor=#fff2cc;strokeColor=#d6b656;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="110" y="-1000" width="540" height="50" as="geometry" />
         </mxCell>
         <mxCell id="4dN72A35e-d_RiINBZcp-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="4dN72A35e-d_RiINBZcp-16" target="4dN72A35e-d_RiINBZcp-21" edge="1">
           <mxGeometry relative="1" as="geometry" />
