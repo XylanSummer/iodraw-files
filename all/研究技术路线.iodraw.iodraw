@@ -32,7 +32,7 @@
           <mxGeometry x="490" y="-1134" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--14" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;gradientColor=none;strokeWidth=2;dashed=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="60" y="-926" width="650" height="130" as="geometry" />
+          <mxGeometry x="60" y="-926" width="650" height="156" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--15" value="&lt;ul&gt;&lt;li&gt;培养基质的软硬程度&lt;/li&gt;&lt;li&gt;细胞培养的起始密度&lt;/li&gt;&lt;li&gt;培养材料的吸附程度&lt;/li&gt;&lt;li&gt;培养材料的空间限制&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=center;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="113" y="-885" width="230" height="79" as="geometry" />
@@ -85,6 +85,9 @@
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--27" value="验证YAP和值定位变化与染色质环重塑、肝功能成熟之间的因果关系" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="120" y="-628" width="490" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--34" value="明确驱动YAP机械响应的关键物理变量与上游调控机制" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="140" y="-807.5" width="490" height="27.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
