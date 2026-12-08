@@ -103,8 +103,8 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="jqpUdgdfjEjqMqAyz_g--38" value="&lt;br&gt;&lt;ul&gt;&lt;li&gt;激活型/抑制型染色质环&lt;/li&gt;&lt;li&gt;三维染色质结构特征&lt;/li&gt;&lt;li&gt;YAP/CEBP&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="68" y="-523" width="260" height="49" as="geometry" />
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--38" value="&lt;br&gt;&lt;ul&gt;&lt;li&gt;激活型/抑制型染色质环&lt;/li&gt;&lt;li&gt;三维染色质结构特征&lt;/li&gt;&lt;li&gt;YAP/CEBPB共调控机制&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="68" y="-523" width="195" height="60" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="jqpUdgdfjEjqMqAyz_g--40" target="jqpUdgdfjEjqMqAyz_g--44">
           <mxGeometry relative="1" as="geometry">
@@ -114,7 +114,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="jqpUdgdfjEjqMqAyz_g--40" value="&lt;ul&gt;&lt;li&gt;Hippo依赖/非依赖机制区分&lt;/li&gt;&lt;li&gt;药物或基因手段干预YAP定位&lt;/li&gt;&lt;li&gt;&lt;div align=&quot;left&quot;&gt;功能回补实验&lt;/div&gt;&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=center;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--40" value="&lt;ul&gt;&lt;li&gt;共调控因子功能干预&lt;/li&gt;&lt;li&gt;扰动关键染色质环&lt;/li&gt;&lt;li&gt;顺式调控元件功能验证&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=center;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="418" y="-523" width="260" height="49" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--41" value="染色质环与共调控因子解析" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
