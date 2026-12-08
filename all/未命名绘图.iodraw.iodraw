@@ -4,8 +4,8 @@
       <root>
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
-        <mxCell id="WIyWlLk6GJQsqaUBKTNV-3" value="生物机械力-YAP-染色质重塑-肝细胞功能" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
-          <mxGeometry x="170" y="60" width="510" height="40" as="geometry" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-3" value="&lt;div&gt;前期研究基础&lt;/div&gt;&lt;div&gt;不同培养材料中HepaRG细胞染色质重塑&lt;/div&gt;&lt;div&gt;YAP介导的细胞命运调控与肝功能成熟&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="210" y="50" width="510" height="40" as="geometry" />
         </mxCell>
         <mxCell id="4dN72A35e-d_RiINBZcp-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="4dN72A35e-d_RiINBZcp-0" target="4dN72A35e-d_RiINBZcp-1">
           <mxGeometry relative="1" as="geometry" />
