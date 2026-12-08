@@ -112,16 +112,16 @@
         <mxCell id="jqpUdgdfjEjqMqAyz_g--14" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;gradientColor=none;strokeWidth=2;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="60" y="-910" width="650" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="jqpUdgdfjEjqMqAyz_g--15" value="&lt;div&gt;1. 2D/3D细胞培养&lt;/div&gt;&lt;div&gt;2. BL-Hi-C、ChIP-seq、CUT&amp;amp;Tag、RNAseq&lt;/div&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=center;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--15" value="&lt;ul&gt;&lt;li&gt;培养基质的软硬程度&lt;/li&gt;&lt;li&gt;细胞培养密度&lt;/li&gt;&lt;li&gt;培养材料的吸附程度&lt;/li&gt;&lt;li&gt;培养材料的空间限制&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=center;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="80" y="-880" width="260" height="60" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--16" value="&lt;div&gt;1. YAP核质分布变化&lt;/div&gt;&lt;div&gt;2.YAP相关染色质环双向调控&lt;/div&gt;&lt;div&gt;3. YAP和CEBP家族基因共调控&lt;/div&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=center;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="448" y="-880" width="230" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="jqpUdgdfjEjqMqAyz_g--17" value="01 生物机械力改变与YAP信号传导" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--17" value="01 生物机械力改变与YAP信号传导" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="255" y="-920" width="260" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="jqpUdgdfjEjqMqAyz_g--18" value="研究模型与技术基础" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--18" value="生物机械力变量" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="150" y="-904" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--19" value="前期关键发现" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
