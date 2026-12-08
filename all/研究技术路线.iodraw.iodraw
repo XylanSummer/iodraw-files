@@ -114,7 +114,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="jqpUdgdfjEjqMqAyz_g--40" value="&lt;ul&gt;&lt;li&gt;干预YAP的蛋白活性&lt;/li&gt;&lt;li&gt;降低或过表达YAP&lt;/li&gt;&lt;li&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="jqpUdgdfjEjqMqAyz_g--40" value="&lt;ul&gt;&lt;li&gt;干预YAP的蛋白活性&lt;/li&gt;&lt;li&gt;降低或过表达YAP的基因&lt;/li&gt;&lt;li&gt;共调控转录因子功能干预&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=left;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="405.5" y="-523" width="200" height="60" as="geometry" />
         </mxCell>
         <mxCell id="jqpUdgdfjEjqMqAyz_g--41" value="染色质环与共调控因子解析" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
