@@ -84,16 +84,21 @@
         <mxCell id="4dN72A35e-d_RiINBZcp-44" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="4dN72A35e-d_RiINBZcp-41" target="4dN72A35e-d_RiINBZcp-43">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="4dN72A35e-d_RiINBZcp-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="4dN72A35e-d_RiINBZcp-41">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="4dN72A35e-d_RiINBZcp-41" value="YAP介导染色质重塑的分子机制及因果验证" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="235" y="434" width="390" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="4dN72A35e-d_RiINBZcp-43" value="" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="4dN72A35e-d_RiINBZcp-43" value="扰动三维培养肿瘤侵袭模型" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="370" y="544" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="4dN72A35e-d_RiINBZcp-45" value="&lt;div&gt;定量测量细胞状态的稳健性&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="210" y="544" width="120" height="60" as="geometry" />
+        <mxCell id="4dN72A35e-d_RiINBZcp-45" value="&lt;div align=&quot;center&quot;&gt;定量测量细胞状态的稳健性&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;rounded=1;align=center;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="210" y="544" width="100" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="4dN72A35e-d_RiINBZcp-46" value="" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="4dN72A35e-d_RiINBZcp-46" value="药物敏感性评价" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;rounded=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="530" y="550" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
